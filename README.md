@@ -4,13 +4,45 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This is Flutter project for Android & IOS to search github repos with githb API, save as favourites with sqflite, view details & theme support
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+💻 Tech Stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Flutter 3.7+
+
+Provider for state management
+
+Sqflite for local database storage
+
+Shared Preferences for theme persistence
+
+HTTP package for GitHub API integration
+
+
+📂 Folder Structure
+github_explorer_app/
+│
+├── lib/
+│   ├── models/          # Data models (Items, Owner, Repo)
+│   ├── providers/       # State management
+│   ├── screens/         # UI screens
+│   ├── services/        # API & DB services
+├── assets/
+│   ├── icon/            # App launcher icon
+│   └── demo.gif         # Demo GIF
+└── pubspec.yaml
+
+
+⚡ Getting Started
+1. Clone the repo
+ https://github.com/akshayshivalekar12-cmyk/Github-Explorer-App---Flutter.git
+ cd github_explorer_app
+
+2. Install dependencies
+   flutter pub get
+
+3. Run the app
+   flutter run
+
+
